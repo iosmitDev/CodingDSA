@@ -50,8 +50,8 @@ class ViewController: UIViewController {
         // MARK: - Main
         //======================================================
 
-        let tester5 = ValidPalindromeTester()
-        tester5.run()
+        let tester6 = ValidPalindromeTester()
+        tester6.run()
         
         let mytest = ValidAnagramTest()
       //  print(mytest.isAnagramValidOptimalSolution("anagram", "managra"))//true
